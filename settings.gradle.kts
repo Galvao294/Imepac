@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "Imepac"
 include(":app")
+
