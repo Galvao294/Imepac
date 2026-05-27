@@ -8,7 +8,7 @@
         android:enableOnBackInvokedCallback="true"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
-        android:label="Imepac"
+        android:label="Mercado Imepac"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.Imepac"
@@ -16,9 +16,21 @@
         tools:targetApi="34">
 
         <activity
+            android:name=".DetalhesProdutoActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+        <activity
+            android:name=".ListaProdutosActivity"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+        <activity
+            android:name=".FormProduto"
+            android:exported="false"
+            android:theme="@style/AppTheme" />
+        <activity
             android:name=".TelaPerfil"
             android:exported="true"
-            android:label="Imepac"
+            android:label="Perfil"
             android:theme="@style/AppTheme" />
         <activity
             android:name=".TelaPrincipal"
@@ -30,18 +42,15 @@
             android:theme="@style/AppTheme" />
         <activity
             android:name=".FormLogin"
-            android:exported="false" />
-        <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:label="Imepac"
-            android:theme="@style/Theme.Imepac">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
